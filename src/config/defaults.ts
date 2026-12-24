@@ -13,12 +13,13 @@ import type {
  * =====================================================================
  */
 
-// User-provided playful cat memes & Catwoman mask (optimized for fast static hosting)
+// User-provided playful cat memes, Catwoman mask & birthday portrait (optimized for fast static hosting)
 export const MEME_CATWOMAN_MASK = './assets/catwoman-mask.jpg';
 export const MEME_CAT_COOL = './assets/cat-cool.png';
 export const MEME_CAT_FLOWERS = './assets/cat-flowers.png';
 export const MEME_CAT_BATMAN = './assets/catwoman-kitten.jpg';
 export const MEME_CAT_SHAKA = './assets/cat-shaka.jpg';
+export const BIRTHDAY_GIRL_PHOTO = './assets/birthday-girl.jpg';
 
 // Cute gingham & cream landscape palettes
 export const COLOR_PALETTES: ColorPalette[] = [

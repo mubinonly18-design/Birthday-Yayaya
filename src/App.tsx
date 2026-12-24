@@ -7,6 +7,7 @@ import {
   Heart,
 } from 'lucide-react';
 import {
+  BIRTHDAY_GIRL_PHOTO,
   COLOR_PALETTES,
   DEFAULT_BIRTHDAY_CONFIG,
   EXCITED_CHOICES,
@@ -949,19 +950,33 @@ export default function App() {
                           onWishMade={() => setFireworksKey((k) => k + 1)}
                         />
                       ) : (
-                        <div className="mx-auto w-[210px] sm:w-[235px] -rotate-2 rounded-3xl border-[6px] border-white bg-white p-2 pb-4 shadow-[0_18px_40px_rgba(80,35,62,0.14)] transition-transform duration-300 hover:rotate-0">
-                          <div className="aspect-[3/4] w-full overflow-hidden rounded-2xl bg-[#f7f2f8]">
-                            <img
-                              src={batmanMeme.src}
-                              alt="Catwoman kitten meme with pink bow"
-                              referrerPolicy="no-referrer"
-                              draggable={false}
-                              className="h-full w-full object-cover object-top"
-                            />
+                        <div className="relative mx-auto flex w-full max-w-[300px] items-end justify-center pb-3 pr-10 sm:max-w-[320px] sm:pr-12">
+                          <div className="relative z-10 w-[205px] -rotate-2 rounded-3xl border-[6px] border-white bg-white p-2 pb-3.5 shadow-[0_18px_40px_rgba(80,35,62,0.16)] transition-transform duration-300 hover:rotate-0 sm:w-[225px]">
+                            <div className="aspect-[3/4] w-full overflow-hidden rounded-2xl bg-[#f7f2f8]">
+                              <img
+                                src={BIRTHDAY_GIRL_PHOTO}
+                                alt={config.birthdayGirlName.trim() || 'Birthday girl'}
+                                referrerPolicy="no-referrer"
+                                draggable={false}
+                                className="h-full w-full object-cover object-top"
+                              />
+                            </div>
+                            <p className="mt-2.5 text-center text-xs font-semibold text-[var(--bw-ink-muted)]">
+                              Happy Birthday, Catwoman
+                            </p>
                           </div>
-                          <p className="mt-3 text-center text-xs font-semibold text-[var(--bw-ink-muted)]">
-                            Happy Birthday, Catwoman
-                          </p>
+
+                          <div className="absolute right-0 bottom-0 z-20 w-[108px] rotate-6 rounded-2xl border-[5px] border-white bg-white p-1.5 pb-2 shadow-[0_14px_30px_rgba(80,35,62,0.18)] transition-transform duration-300 hover:rotate-0 hover:scale-105 sm:w-[120px]">
+                            <div className="aspect-[3/4] w-full overflow-hidden rounded-xl bg-[#f7f2f8]">
+                              <img
+                                src={batmanMeme.src}
+                                alt="Catwoman kitten meme with pink bow"
+                                referrerPolicy="no-referrer"
+                                draggable={false}
+                                className="h-full w-full object-cover object-top"
+                              />
+                            </div>
+                          </div>
                         </div>
                       )}
                     </div>
